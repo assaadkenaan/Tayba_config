@@ -1,14 +1,14 @@
 {
-  "latest": "1.0.37",
+  "latest": "1.0.38",
   "android_url": "https://play.google.com/store/apps/details?id=com.tayba.app",
   "notes": {
-    "fr": "Un nouvel accueil pour le Ramadan et un affichage plus clair.",
-    "en": "A new Home screen for Ramadan and a clearer display.",
-    "ar": "واجهة جديدة لرمضان وعرض أوضح.",
-    "es": "Una nueva pantalla de inicio para el Ramadán y una visualización más clara.",
-    "id": "Beranda baru untuk Ramadan dan tampilan yang lebih jelas.",
-    "tr": "Ramazan için yeni ana sayfa ve daha net bir görünüm.",
-    "bn": "রমজানের জন্য নতুন হোম স্ক্রিন ও আরও স্পষ্ট প্রদর্শন।",
-    "ru": "Новый главный экран на Рамадан и более понятное отображение."
+    "fr": "Une recherche du Coran plus simple et des rappels de prière plus fiables.",
+    "en": "Easier Quran search and more reliable prayer reminders.",
+    "ar": "بحث أسهل في القرآن وتنبيهات صلاة أكثر موثوقية.",
+    "es": "Una búsqueda más sencilla en el Corán y avisos de oración más fiables.",
+    "id": "Pencarian Quran lebih mudah dan pengingat salat lebih andal.",
+    "tr": "Kur'an'da daha kolay arama ve daha güvenilir namaz hatırlatıcıları.",
+    "bn": "কুরআনে আরও সহজ অনুসন্ধান ও আরও নির্ভরযোগ্য নামাজের অনুস্মারক।",
+    "ru": "Более удобный поиск по Корану и более надёжные напоминания о намазе."
   }
 }
