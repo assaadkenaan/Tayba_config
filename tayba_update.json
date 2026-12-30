@@ -1,14 +1,14 @@
 {
-  "latest": "1.0.38",
+  "latest": "1.0.40",
   "android_url": "https://play.google.com/store/apps/details?id=com.tayba.app",
   "notes": {
-    "fr": "Une recherche du Coran plus simple et des rappels de prière plus fiables.",
-    "en": "Easier Quran search and more reliable prayer reminders.",
-    "ar": "بحث أسهل في القرآن وتنبيهات صلاة أكثر موثوقية.",
-    "es": "Una búsqueda más sencilla en el Corán y avisos de oración más fiables.",
-    "id": "Pencarian Quran lebih mudah dan pengingat salat lebih andal.",
-    "tr": "Kur'an'da daha kolay arama ve daha güvenilir namaz hatırlatıcıları.",
-    "bn": "কুরআনে আরও সহজ অনুসন্ধান ও আরও নির্ভরযোগ্য নামাজের অনুস্মারক।",
-    "ru": "Более удобный поиск по Корану и более надёжные напоминания о намазе."
+    "fr": "L'adhan se fait entendre même si le son choisi n'est plus sur le téléphone, et les textes sont plus lisibles.",
+    "en": "The adhan plays even if the sound you chose is no longer on your phone, and text is easier to read.",
+    "ar": "أصبح الأذان يُسمع حتى إذا لم يعد الصوت المختار موجودًا على الهاتف، والنصوص أوضح.",
+    "es": "El adhan suena aunque el sonido elegido ya no esté en el teléfono, y los textos se leen mejor.",
+    "id": "Azan tetap terdengar meskipun suara yang dipilih sudah tidak ada di ponsel, dan teks lebih mudah dibaca.",
+    "tr": "Seçtiğiniz ses artık telefonda olmasa bile ezan duyulur, yazılar da daha okunaklı.",
+    "bn": "বেছে নেওয়া শব্দ ফোনে আর না থাকলেও আজান শোনা যায়, আর লেখা আরও স্পষ্ট।",
+    "ru": "Азан звучит, даже если выбранного звука больше нет на телефоне, а тексты читаются легче."
   }
 }
